@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đố vui bóng đá</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <div id="start">
+    <h1>⚽ Đố vui bóng đá</h1>
+    <p class="big">10 câu hỏi</p>
+    <p>Mỗi câu có 3 lựa chọn và chỉ một đáp án đúng.<br>Trả lời đúng được 1 điểm. Chúc bạn may mắn!</p>
+    <button id="startBtn" class="btn">Bắt đầu chơi</button>
+  </div>
+  <div id="quiz" hidden>
+    <header>
+      <h1>⚽ Đố vui bóng đá</h1>
+      <div class="info">
+        <span id="progress">Câu 1/10</span>
+        <span id="score">Điểm: 0</span>
+      </div>
+      <div class="bar"><div id="barFill"></div></div>
+    </header>
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <p id="feedback" aria-live="polite"></p>
+    <button id="next" class="btn" hidden>Câu tiếp theo</button>
+  </div>
+  <div id="result" hidden>
+    <h1>🏆 Kết quả</h1>
+    <p class="big" id="finalScore"></p>
+    <p id="comment"></p>
+    <button id="restart" class="btn">Chơi lại</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
